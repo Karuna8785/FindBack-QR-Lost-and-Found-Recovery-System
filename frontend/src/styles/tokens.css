@@ -1,0 +1,25 @@
+/* FindBack Design Tokens: Gold, Black, Orange, Green, Silver */
+:root {
+  --fb-black: #0a0a0c;
+  --fb-black-elevated: #131318;
+  --fb-black-card: #181820;
+  --fb-border: #2a2a36;
+
+  --fb-gold: #d4af37;
+  --fb-gold-bright: #f2cf5b;
+  --fb-gold-glow: rgba(212, 175, 55, 0.22);
+
+  --fb-orange: #ff6b1a;
+  --fb-orange-soft: rgba(255, 107, 26, 0.16);
+
+  --fb-green: #10b981;
+  --fb-green-soft: rgba(16, 185, 129, 0.16);
+
+  --fb-silver: #c0c5ce;
+  --fb-silver-bright: #e5e8ee;
+  --fb-silver-muted: #8b92a1;
+
+  --fb-radius: 14px;
+  --fb-radius-sm: 8px;
+  --fb-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
