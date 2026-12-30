@@ -1,0 +1,64 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--fb-black);
+  color: var(--fb-silver-bright);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--fb-gold);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--fb-gold-bright);
+}
+
+.fb-container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.fb-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.fb-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.fb-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.fb-grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.fb-text-gold {
+  color: var(--fb-gold);
+}
+
+.fb-text-orange {
+  color: var(--fb-orange);
+}
+
+.fb-text-green {
+  color: var(--fb-green);
+}
+
+.fb-text-silver {
+  color: var(--fb-silver);
+}
