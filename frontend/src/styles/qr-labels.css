@@ -1,0 +1,29 @@
+.fb-qr-box {
+  background: var(--fb-gold);
+  padding: 14px;
+  border-radius: 12px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--fb-black);
+}
+
+.fb-printable-sheet {
+  background: #101014;
+  border: 2px dashed var(--fb-gold);
+  border-radius: var(--fb-radius);
+  padding: 20px;
+  text-align: center;
+}
+
+@media print {
+  .fb-navbar,
+  .fb-no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+}
