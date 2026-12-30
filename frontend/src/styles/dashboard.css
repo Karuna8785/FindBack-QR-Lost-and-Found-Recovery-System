@@ -1,0 +1,58 @@
+.fb-hero {
+  background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.16), transparent 55%),
+    radial-gradient(circle at bottom left, rgba(255, 107, 26, 0.12), transparent 50%),
+    var(--fb-black-elevated);
+  border: 1px solid var(--fb-gold);
+  border-radius: 18px;
+  padding: 40px 32px;
+  margin-bottom: 28px;
+}
+
+.fb-stat-card {
+  background: var(--fb-black-card);
+  border: 1px solid var(--fb-border);
+  border-left: 4px solid var(--fb-gold);
+  border-radius: var(--fb-radius);
+  padding: 18px;
+}
+
+.fb-stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--fb-gold-bright);
+}
+
+.fb-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-left: 2px solid var(--fb-gold);
+  padding-left: 16px;
+}
+
+.fb-timeline-step {
+  background: var(--fb-black-elevated);
+  border: 1px solid var(--fb-border);
+  border-radius: var(--fb-radius-sm);
+  padding: 10px 14px;
+}
+
+.fb-chat-bubble {
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  max-width: 85%;
+}
+
+.fb-chat-finder {
+  background: var(--fb-orange-soft);
+  border: 1px solid var(--fb-orange);
+  align-self: flex-start;
+}
+
+.fb-chat-owner {
+  background: var(--fb-green-soft);
+  border: 1px solid var(--fb-green);
+  align-self: flex-end;
+  margin-left: auto;
+}
